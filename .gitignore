@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.log
+.kis_token_cache.json
+logs/
+.pytest_cache/
+*.egg-info/
