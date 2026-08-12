@@ -63,19 +63,36 @@ h1 {
   background: #1a1a1e;
 }
 
-.player-empty {
+.player-controls {
   display: flex;
   align-items: center;
-  justify-content: center;
-  height: 120px;
-  color: #888;
+  gap: 0.8rem;
+  padding: 0.6rem 0.8rem;
+}
+
+.play-toggle {
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  border: none;
+  background: #6c5ce7;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.play-toggle:disabled {
+  opacity: 0.5;
+  cursor: default;
 }
 
 .now-playing {
-  padding: 0.6rem 0.8rem;
   margin: 0;
   font-size: 0.9rem;
   color: #ccc;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .song-list {
